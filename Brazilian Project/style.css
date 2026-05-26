@@ -1,0 +1,196 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    background-color: #111111;
+    color: #ffffff;
+    font-family: "Playfair Display", serif;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    position: fixed;
+    width: 100%;
+    background-color: #111111;
+    z-index: 100;
+}
+
+.logo{
+    color: #c9a84c;
+    font-size: 24px;
+    font-weight: bold;  
+    letter-spacing: 3px;
+}
+
+nav ul{display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav ul li a{
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+nav ul li a:hover {
+    colour: #c9a84c
+}
+
+#hero{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding-top: 88px;
+
+}
+
+#hero h1{
+    font-size: 72px;
+    font-weight: bold;
+    letter-spacing: 8px;
+    color: #ffffff;
+}
+
+#hero p{
+    font-size: 18px;
+    color: #c9a84c;
+    letter-spacing: 3px;
+    margin-top: 20px;
+}
+
+#hero a{
+    margin-top: 40px;
+    padding: 15px 40px;
+    border: 2px solid #c9a84c;
+    color: #c9a84c;
+    text-decoration: none;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+#hero a:hover{
+    background-color: #c9a84c;
+    color: #111111;
+}
+
+#about {
+    padding: 100px 50px;
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+#about h2{
+    font-size: 36px;
+    color: #c9a84c;
+    letter-spacing: 5px;
+    margin-bottom: 20px;
+}
+
+#about p{
+    font-size: 16px;
+    line-height: 1.8;
+    color: #cccccc;
+}
+
+#services {
+    padding: 100px 50px;
+    text-align: center;
+}
+
+#services h2 {
+    font-size: 36px;
+    color: #C9A84C;
+    letter-spacing: 5px;
+    margin-bottom: 50px;
+}
+
+.service-card {
+    display: inline-block;
+    width: 28%;
+    margin: 10px;
+    padding: 40px 20px;
+    border: 1px solid #C9A84C;
+    vertical-align: top;
+}
+
+.service-card h3 {
+    font-size: 20px;
+    color: #C9A84C;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.service-card p {
+    font-size: 14px;
+    color: #cccccc;
+    line-height: 1.8;
+}
+
+#portfolio {
+    padding: 100px 50px;
+    text-align: center;
+}
+
+#portfolio h2 {
+    font-size: 36px;
+    color: #C9A84C;
+    letter-spacing: 5px;
+    margin-bottom: 50px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+#contact {
+    padding: 100px 50px;
+    text-align: center;
+}
+
+#contact h2 {
+    font-size: 36px;
+    color: #C9A84C;
+    letter-spacing: 5px;
+    margin-bottom: 30px;
+}
+
+#contact p {
+    font-size: 16px;
+    color: #cccccc;
+    line-height: 2;
+}
+
+footer {
+    padding: 30px;
+    text-align: center;
+    border-top: 1px solid #C9A84C;
+    color: #cccccc;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
